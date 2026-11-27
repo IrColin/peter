@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kalo's Business — boutique en ligne de mode, accessoires, maison et high-tech. Une sélection raffinée, livrée chez vous.">
+  <meta name="theme-color" content="#15171c">
+  <title>Kalo's Business — Boutique en ligne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315171c'/%3E%3Ctext x='32' y='46' font-family='Georgia' font-size='40' fill='%23d9b26b' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/accueil" class="brand">
+        <span class="brand-mark">K</span>
+        <span id="brandName">Kalo's <span class="brand-light">Business</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#/accueil" data-nav="accueil">Accueil</a>
+        <a href="#/boutique" data-nav="boutique">Boutique</a>
+        <a href="#/categorie/Mode" data-nav="categorie">Mode</a>
+        <a href="#/categorie/Maison" data-nav="categorie">Maison</a>
+        <a href="#/categorie/Accessoires" data-nav="categorie">Accessoires</a>
+        <a href="#/a-propos" data-nav="a-propos">À propos</a>
+        <a href="#/contact" data-nav="contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-action menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+        <a href="#/favoris" class="icon-action" aria-label="Favoris" title="Favoris">♡</a>
+        <a href="#/compte" class="icon-action" aria-label="Mon compte" title="Mon compte">👤</a>
+        <a href="#/panier" class="icon-action" aria-label="Panier" title="Panier">
+          🛍<span class="badge-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#/accueil" class="brand">
+            <span class="brand-mark">K</span>
+            <span id="footerBrand">Kalo's Business</span>
+          </a>
+          <p style="font-size:13px;margin-top:18px;max-width:320px;color:#9ca0ad">Une boutique pensée pour ceux qui aiment les belles choses, sans compromis sur la simplicité.</p>
+        </div>
+        <div>
+          <h5>Boutique</h5>
+          <a href="#/boutique">Tous les produits</a>
+          <a href="#/categorie/Mode">Mode</a>
+          <a href="#/categorie/Accessoires">Accessoires</a>
+          <a href="#/categorie/Maison">Maison</a>
+          <a href="#/categorie/Électronique">Électronique</a>
+        </div>
+        <div>
+          <h5>Aide</h5>
+          <a href="#/a-propos">À propos</a>
+          <a href="#/contact">Nous contacter</a>
+          <a href="#/compte">Mon compte</a>
+          <a href="#/commandes">Mes commandes</a>
+          <a href="#/favoris">Mes favoris</a>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <a href="mailto:contact@kalosbusiness.com" id="footerEmail">contact@kalosbusiness.com</a>
+          <a href="tel:+243810000000" id="footerPhone">+243 81 000 00 00</a>
+          <span style="font-size:13px;color:#9ca0ad" id="footerAddress">Kinshasa, République Démocratique du Congo</span>
+          <a href="admin.html" style="margin-top:14px;color:#d9b26b">Espace administration →</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Kalo's Business. Tous droits réservés.</span>
+        <span>Version démo — paiement simulé, aucune donnée bancaire réelle n'est collectée.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chat-fab" id="chatFab" aria-label="Ouvrir le chat" title="Nous écrire">💬</button>
+  <div id="chatRoot"></div>
+  <div class="toast-stack" id="toastStack"></div>
+  <div id="modalRoot"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/illustrations.js"></script>
+  <script src="assets/js/shop.js"></script>
+</body>
+</html>
